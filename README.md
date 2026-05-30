@@ -4,6 +4,8 @@ PoC for the macOS Skywalk/NECP stale-packet `data.kalloc` corruption.
 
 Writeup: https://www.patreon.com/posts/i-chased-mythos-159626707
 
+Panic reports and logs are in `evidence/`.
+
 Build:
 
 ```sh
